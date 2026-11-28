@@ -17,16 +17,22 @@ Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich 
 
 📦 Installation
 
-AXO BAILEYS provides two installation methods.
+Install langsung dari repository GitHub (bukan dari registry npm).
 
-Method 1 — NPM Alias (Recommended)
+Method 1 — GitHub (Recommended)
 
-Add the following configuration to your package.json:
+```bash
+npm install github:rabbaniembunarjuna-rgb/BAILEYS
+```
+
+Catatan: tetap memakai npm CLI, tetapi paketnya diambil dari GitHub, bukan registry npm. Nama paketnya tetap `@axo_cuy/baileys` sesuai `package.json`.
+
+Atau tambahkan ke `package.json`:
 
 ```json
 {
   "dependencies": {
-    "@whiskeysockets/baileys": "npm:@axo_cuy/baileys",
+    "@axo_cuy/baileys": "github:rabbaniembunarjuna-rgb/BAILEYS",
     "jimp": "^1.6.1"
   }
 }
@@ -38,43 +44,36 @@ Import the library in your main JavaScript file:
 const {
   default: makeWASocket,
   // Other Options
-} = require("@whiskeysockets/baileys");
+} = require("@axo_cuy/baileys");
 ```
 
-Method 2 — Direct Installation
+Method 2 — Clone manual
 
-Install the package:
+Kalau mau edit source langsung:
 
 ```bash
-npm install @axo_cuy/baileys
+git clone https://github.com/rabbaniembunarjuna-rgb/BAILEYS.git
+cd BAILEYS
+npm install
 ```
 
-Or add it to your package.json:
+Lalu arahkan dependency bot ke folder tersebut:
 
 ```json
 {
   "dependencies": {
-    "@axo_cuy/baileys": "latest",
+    "@axo_cuy/baileys": "file:../BAILEYS",
     "jimp": "^1.6.1"
   }
 }
-```
-
-Import the library:
-
-```javascript
-const {
-  default: makeWASocket,
-  // Other Options
-} = require("@axo_cuy/baileys");
 ```
 
 ---
 
 ⚙️ Requirements
 
-· Node.js 21+
-· npm
+· Node.js 20+
+· Git
 · Internet connection
 
 ---
