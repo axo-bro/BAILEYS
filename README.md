@@ -22,7 +22,7 @@ Install langsung dari repository GitHub (bukan dari registry npm).
 Method 1 — GitHub (Recommended)
 
 ```bash
-npm install github:rabbaniembunarjuna-rgb/BAILEYS
+npm install github:axo-bro/BAILEYS
 ```
 
 Catatan: tetap memakai npm CLI, tetapi paketnya diambil dari GitHub, bukan registry npm. Nama paketnya tetap `@axo_cuy/baileys` sesuai `package.json`.
@@ -32,7 +32,7 @@ Atau tambahkan ke `package.json`:
 ```json
 {
   "dependencies": {
-    "@axo_cuy/baileys": "github:rabbaniembunarjuna-rgb/BAILEYS",
+    "@axo_cuy/baileys": "github:axo-bro/BAILEYS",
     "jimp": "^1.6.1"
   }
 }
@@ -52,7 +52,7 @@ Method 2 — Clone manual
 Kalau mau edit source langsung:
 
 ```bash
-git clone https://github.com/rabbaniembunarjuna-rgb/BAILEYS.git
+git clone https://github.com/axo-bro/BAILEYS.git
 cd BAILEYS
 npm install
 ```
