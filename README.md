@@ -1,13 +1,13 @@
 
-# 🚀 SAKATA BAILEYS
+# 🚀 AXO BAILEYS
 
 <p align="center">
-  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="SAKATA BAILEYS">
+  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="AXO BAILEYS">
 </p>
 
 <p align="center">
   <b>Advanced WhatsApp Web API Library</b><br>
-  Modified Baileys by Sakata Official
+  Modified Baileys by Axo Official
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ## 📖 Introduction
 
-SAKATA BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by Sakata Official.
+AXO BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by Axo Official.
 
 Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich Messages, authentication support, media processing, and additional WhatsApp features.
 
@@ -29,7 +29,7 @@ Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich 
 
 ## 📦 Installation
 
-SAKATA BAILEYS can be installed directly from GitHub.
+AXO BAILEYS can be installed directly from GitHub.
 
 ### Method 1 — GitHub Installation (Recommended)
 
